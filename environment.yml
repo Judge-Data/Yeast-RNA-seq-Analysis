@@ -1,0 +1,25 @@
+name: yeast-rnaseq
+channels:
+  - conda-forge
+  - bioconda
+  - nodefaults
+dependencies:
+  - star=2.7.11b
+  - fastqc=0.13.0
+  - sra-tools
+  - samtools
+  - multiqc
+  - subread
+  - r-base
+  - r-ggplot2
+  - r-ggrepel
+  - r-scales
+  - r-pheatmap
+  - bioconductor-deseq2
+  - bioconductor-clusterprofiler
+  - bioconductor-org.sc.sgd.db
+  - bioconductor-enrichplot
+  - bioconductor-annotationdbi
+  - wget
+  - gzip
+  - unzip

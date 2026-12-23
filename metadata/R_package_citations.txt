@@ -1,0 +1,251 @@
+R SOFTWARE CITATION
+===================
+To cite R in publications use:
+
+  R Core Team (2026). _R: A Language and Environment for Statistical
+  Computing_. R Foundation for Statistical Computing, Vienna, Austria.
+  <https://www.R-project.org/>.
+
+A BibTeX entry for LaTeX users is
+
+  @Manual{,
+    title = {R: A Language and Environment for Statistical Computing},
+    author = {{R Core Team}},
+    organization = {R Foundation for Statistical Computing},
+    address = {Vienna, Austria},
+    year = {2026},
+    url = {https://www.R-project.org/},
+  }
+
+We have invested a lot of time and effort in creating R, please cite it
+when using it for data analysis. See also ‘citation("pkgname")’ for
+citing R packages.
+
+
+========================================
+Package: DESeq2 
+Version: 1.50.2 
+========================================
+
+To cite package ‘DESeq2’ in publications use:
+
+  Love, M.I., Huber, W., Anders, S. Moderated estimation of fold change
+  and dispersion for RNA-seq data with DESeq2 Genome Biology 15(12):550
+  (2014)
+
+A BibTeX entry for LaTeX users is
+
+  @Article{,
+    title = {Moderated estimation of fold change and dispersion for RNA-seq data with DESeq2},
+    author = {Michael I. Love and Wolfgang Huber and Simon Anders},
+    year = {2014},
+    journal = {Genome Biology},
+    doi = {10.1186/s13059-014-0550-8},
+    volume = {15},
+    issue = {12},
+    pages = {550},
+  }
+
+
+========================================
+Package: ggplot2 
+Version: 4.0.5 
+========================================
+
+To cite ggplot2 in publications, please use
+
+  H. Wickham. ggplot2: Elegant Graphics for Data Analysis.
+  Springer-Verlag New York, 2016.
+
+A BibTeX entry for LaTeX users is
+
+  @Book{,
+    author = {Hadley Wickham},
+    title = {ggplot2: Elegant Graphics for Data Analysis},
+    publisher = {Springer-Verlag New York},
+    year = {2016},
+    isbn = {978-3-319-24277-4},
+    url = {https://ggplot2.tidyverse.org},
+  }
+
+
+========================================
+Package: ggrepel 
+Version: 0.9.8 
+========================================
+
+To cite package ‘ggrepel’ in publications use:
+
+  Slowikowski K (2026). _ggrepel: Automatically Position
+  Non-Overlapping Text Labels with 'ggplot2'_.
+  doi:10.32614/CRAN.package.ggrepel
+  <https://doi.org/10.32614/CRAN.package.ggrepel>, R package version
+  0.9.8, <https://CRAN.R-project.org/package=ggrepel>.
+
+A BibTeX entry for LaTeX users is
+
+  @Manual{,
+    title = {ggrepel: Automatically Position Non-Overlapping Text Labels with
+'ggplot2'},
+    author = {Kamil Slowikowski},
+    year = {2026},
+    note = {R package version 0.9.8},
+    url = {https://CRAN.R-project.org/package=ggrepel},
+    doi = {10.32614/CRAN.package.ggrepel},
+  }
+
+
+========================================
+Package: pheatmap 
+Version: 1.0.13 
+========================================
+
+To cite package ‘pheatmap’ in publications use:
+
+  Kolde R (2025). _pheatmap: Pretty Heatmaps_.
+  doi:10.32614/CRAN.package.pheatmap
+  <https://doi.org/10.32614/CRAN.package.pheatmap>, R package version
+  1.0.13, <https://CRAN.R-project.org/package=pheatmap>.
+
+A BibTeX entry for LaTeX users is
+
+  @Manual{,
+    title = {pheatmap: Pretty Heatmaps},
+    author = {Raivo Kolde},
+    year = {2025},
+    note = {R package version 1.0.13},
+    url = {https://CRAN.R-project.org/package=pheatmap},
+    doi = {10.32614/CRAN.package.pheatmap},
+  }
+
+
+========================================
+Package: scales 
+Version: 1.4.0 
+========================================
+
+To cite package ‘scales’ in publications use:
+
+  Wickham H, Pedersen T, Seidel D (2025). _scales: Scale Functions for
+  Visualization_. doi:10.32614/CRAN.package.scales
+  <https://doi.org/10.32614/CRAN.package.scales>, R package version
+  1.4.0, <https://CRAN.R-project.org/package=scales>.
+
+A BibTeX entry for LaTeX users is
+
+  @Manual{,
+    title = {scales: Scale Functions for Visualization},
+    author = {Hadley Wickham and Thomas Lin Pedersen and Dana Seidel},
+    year = {2025},
+    note = {R package version 1.4.0},
+    url = {https://CRAN.R-project.org/package=scales},
+    doi = {10.32614/CRAN.package.scales},
+  }
+
+
+========================================
+Package: clusterProfiler 
+Version: 4.18.4 
+========================================
+
+Please cite S. Xu (2024) for using clusterProfiler. In addition, please
+cite G. Yu (2010) when using GOSemSim, G. Yu (2015) when using DOSE and
+G. Yu (2015) when using ChIPseeker.
+
+  G Yu. Thirteen years of clusterProfiler. The Innovation. 2024,
+  5(6):100722
+
+  S Xu, E Hu, Y Cai, Z Xie, X Luo, L Zhan, W Tang, Q Wang, B Liu, R
+  Wang, W Xie, T Wu, L Xie, G Yu. Using clusterProfiler to characterize
+  multiomics data. Nature Protocols. 2024, 19(11):3292-3320
+
+  T Wu, E Hu, S Xu, M Chen, P Guo, Z Dai, T Feng, L Zhou, W Tang, L
+  Zhan, X Fu, S Liu, X Bo, and G Yu. clusterProfiler 4.0: A universal
+  enrichment tool for interpreting omics data. The Innovation. 2021,
+  2(3):100141
+
+  Guangchuang Yu, Li-Gen Wang, Yanyan Han and Qing-Yu He.
+  clusterProfiler: an R package for comparing biological themes among
+  gene clusters. OMICS: A Journal of Integrative Biology 2012,
+  16(5):284-287
+
+To see these entries in BibTeX format, use 'print(<citation>,
+bibtex=TRUE)', 'toBibtex(.)', or set
+'options(citation.bibtex.max=999)'.
+
+
+========================================
+Package: org.Sc.sgd.db 
+Version: 3.22.0 
+========================================
+
+To cite package ‘org.Sc.sgd.db’ in publications use:
+
+  Carlson M (2025). _org.Sc.sgd.db: Genome wide annotation for Yeast_.
+  R package version 3.22.0.
+
+A BibTeX entry for LaTeX users is
+
+  @Manual{,
+    title = {org.Sc.sgd.db: Genome wide annotation for Yeast},
+    author = {Marc Carlson},
+    year = {2025},
+    note = {R package version 3.22.0},
+  }
+
+ATTENTION: This citation information has been auto-generated from the
+package DESCRIPTION file and may need manual editing, see
+‘help("citation")’.
+
+
+========================================
+Package: enrichplot 
+Version: 1.30.5 
+========================================
+
+To cite package ‘enrichplot’ in publications use:
+
+  Yu G (2026). _enrichplot: Visualization of Functional Enrichment
+  Result_. doi:10.18129/B9.bioc.enrichplot
+  <https://doi.org/10.18129/B9.bioc.enrichplot>, R package version
+  1.30.5, <https://bioconductor.org/packages/enrichplot>.
+
+A BibTeX entry for LaTeX users is
+
+  @Manual{,
+    title = {enrichplot: Visualization of Functional Enrichment Result},
+    author = {Guangchuang Yu},
+    year = {2026},
+    note = {R package version 1.30.5},
+    url = {https://bioconductor.org/packages/enrichplot},
+    doi = {10.18129/B9.bioc.enrichplot},
+  }
+
+
+========================================
+Package: AnnotationDbi 
+Version: 1.72.0 
+========================================
+
+To cite package ‘AnnotationDbi’ in publications use:
+
+  Pagès H, Carlson M, Falcon S, Li N (2025). _AnnotationDbi:
+  Manipulation of SQLite-based annotations in Bioconductor_.
+  doi:10.18129/B9.bioc.AnnotationDbi
+  <https://doi.org/10.18129/B9.bioc.AnnotationDbi>, R package version
+  1.72.0, <https://bioconductor.org/packages/AnnotationDbi>.
+
+A BibTeX entry for LaTeX users is
+
+  @Manual{,
+    title = {AnnotationDbi: Manipulation of SQLite-based annotations in Bioconductor},
+    author = {Hervé Pagès and Marc Carlson and Seth Falcon and Nianhua Li},
+    year = {2025},
+    note = {R package version 1.72.0},
+    url = {https://bioconductor.org/packages/AnnotationDbi},
+    doi = {10.18129/B9.bioc.AnnotationDbi},
+  }
+
+ATTENTION: This citation information has been auto-generated from the
+package DESCRIPTION file and may need manual editing, see
+‘help("citation")’.

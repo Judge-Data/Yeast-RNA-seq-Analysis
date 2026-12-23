@@ -1,0 +1,72 @@
+YEAST ORGANISM ANNOTATION DATABASE
+=================================
+
+Package version: 3.22.0 
+
+                 name                                                 value
+1     DBSCHEMAVERSION                                                   2.1
+2             Db type                                                 OrgDb
+3  Supporting package                                         AnnotationDbi
+4            DBSCHEMA                                              YEAST_DB
+5            ORGANISM                              Saccharomyces cerevisiae
+6             SPECIES                                                 Yeast
+7        YGSOURCENAME                                          Yeast Genome
+8         YGSOURCEURL                    http://sgd-archive.yeastgenome.org
+9        YGSOURCEDATE                                            2025-Sep23
+10          CENTRALID                                                   ORF
+11              TAXID                                                559292
+12     KEGGSOURCENAME                                           KEGG GENOME
+13      KEGGSOURCEURL                  ftp://ftp.genome.jp/pub/kegg/genomes
+14     KEGGSOURCEDATE                                            2011-Mar15
+15       GOSOURCENAME                                         Gene Ontology
+16        GOSOURCEURL http://current.geneontology.org/ontology/go-basic.obo
+17       GOSOURCEDATE                                            2025-07-22
+18       EGSOURCEDATE                                            2025-Sep24
+19       EGSOURCENAME                                           Entrez Gene
+20        EGSOURCEURL                  ftp://ftp.ncbi.nlm.nih.gov/gene/DATA
+21       ENSOURCEDATE                                            2025-Sep03
+22       ENSOURCENAME                                               Ensembl
+23        ENSOURCEURL               ftp://ftp.ensembl.org/pub/current_fasta
+24       UPSOURCENAME                                               Uniprot
+25        UPSOURCEURL                               http://www.UniProt.org/
+26       UPSOURCEDATE                              Sat Oct  4 10:27:38 2025
+
+
+GENE ONTOLOGY ANNOTATION DATABASE
+=================================
+
+Package version: 3.22.0 
+
+              name                                                 value
+1     GOSOURCENAME                                         Gene Ontology
+2      GOSOURCEURL http://current.geneontology.org/ontology/go-basic.obo
+3     GOSOURCEDATE                                            2025-07-22
+4          Db type                                                  GODb
+5          package                                         AnnotationDbi
+6         DBSCHEMA                                                 GO_DB
+7   GOEGSOURCEDATE                                            2025-Sep24
+8   GOEGSOURCENAME                                           Entrez Gene
+9    GOEGSOURCEURL                  ftp://ftp.ncbi.nlm.nih.gov/gene/DATA
+10 DBSCHEMAVERSION                                                   2.1
+
+
+GENE ONTOLOGY DATABASE CITATION
+==============================
+
+To cite package ‘GO.db’ in publications use:
+
+  Carlson M (2025). _GO.db: A set of annotation maps describing the
+  entire Gene Ontology_. R package version 3.22.0.
+
+A BibTeX entry for LaTeX users is
+
+  @Manual{,
+    title = {GO.db: A set of annotation maps describing the entire Gene Ontology},
+    author = {Marc Carlson},
+    year = {2025},
+    note = {R package version 3.22.0},
+  }
+
+ATTENTION: This citation information has been auto-generated from the
+package DESCRIPTION file and may need manual editing, see
+‘help("citation")’.

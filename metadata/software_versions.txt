@@ -1,0 +1,33 @@
+Software Versions
+=================
+
+STAR:
+2.7.11b
+
+FastQC:
+FastQC v0.13.0
+
+MultiQC:
+multiqc, version 1.35
+
+SAMtools:
+samtools 1.24
+Using htslib 1.24
+
+featureCounts:
+
+featureCounts v2.1.1
+
+
+SRA Toolkit:
+fasterq-dump : 3.4.1
+
+
+R:
+Rscript (R) version 4.5.3 (2026-03-11)
+
+Conda:
+conda 26.10.0
+
+Git:
+git version 2.53.0

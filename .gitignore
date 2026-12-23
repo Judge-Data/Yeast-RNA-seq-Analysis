@@ -1,0 +1,35 @@
+# Raw sequencing data and reference genome
+data/
+
+# Large sequencing and alignment files
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.sra
+*.bam
+*.bai
+*.sam
+*.cram
+*.crai
+
+# Backup files
+backups/
+
+# Temporary STAR files
+_STARtmp/
+_STARgenome/
+
+# R temporary and session files
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+
+# Python temporary files
+__pycache__/
+*.pyc
+
+# Operating system files
+.DS_Store
+Thumbs.db

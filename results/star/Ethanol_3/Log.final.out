@@ -1,0 +1,37 @@
+                                 Started job on |	Dec 22 17:52:42
+                             Started mapping on |	Dec 22 17:52:42
+                                    Finished on |	Dec 22 17:53:20
+       Mapping speed, Million of reads per hour |	1328.64
+
+                          Number of input reads |	14024544
+                      Average input read length |	50
+                                    UNIQUE READS:
+                   Uniquely mapped reads number |	11859063
+                        Uniquely mapped reads % |	84.56%
+                          Average mapped length |	49.86
+                       Number of splices: Total |	32283
+            Number of splices: Annotated (sjdb) |	21811
+                       Number of splices: GT/AG |	30805
+                       Number of splices: GC/AG |	109
+                       Number of splices: AT/AC |	4
+               Number of splices: Non-canonical |	1365
+                      Mismatch rate per base, % |	0.17%
+                         Deletion rate per base |	0.00%
+                        Deletion average length |	1.23
+                        Insertion rate per base |	0.00%
+                       Insertion average length |	1.10
+                             MULTI-MAPPING READS:
+        Number of reads mapped to multiple loci |	1937128
+             % of reads mapped to multiple loci |	13.81%
+        Number of reads mapped to too many loci |	141968
+             % of reads mapped to too many loci |	1.01%
+                                  UNMAPPED READS:
+  Number of reads unmapped: too many mismatches |	0
+       % of reads unmapped: too many mismatches |	0.00%
+            Number of reads unmapped: too short |	84918
+                 % of reads unmapped: too short |	0.61%
+                Number of reads unmapped: other |	1467
+                     % of reads unmapped: other |	0.01%
+                                  CHIMERIC READS:
+                       Number of chimeric reads |	0
+                            % of chimeric reads |	0.00%

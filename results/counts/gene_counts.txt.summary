@@ -1,0 +1,15 @@
+Status	results/star/Control_1/Aligned.sortedByCoord.out.bam	results/star/Control_2/Aligned.sortedByCoord.out.bam	results/star/Control_3/Aligned.sortedByCoord.out.bam	results/star/Ethanol_1/Aligned.sortedByCoord.out.bam	results/star/Ethanol_2/Aligned.sortedByCoord.out.bam	results/star/Ethanol_3/Aligned.sortedByCoord.out.bam
+Assigned	9553292	13157773	10142145	11298479	16064634	10785943
+Unassigned_Unmapped	127053	288306	228459	204196	335909	228353
+Unassigned_Read_Type	0	0	0	0	0	0
+Unassigned_Singleton	0	0	0	0	0	0
+Unassigned_MappingQuality	0	0	0	0	0	0
+Unassigned_Chimera	0	0	0	0	0	0
+Unassigned_FragmentLength	0	0	0	0	0	0
+Unassigned_Duplicate	0	0	0	0	0	0
+Unassigned_MultiMapping	3902731	4308582	3692150	4243554	5976552	4314814
+Unassigned_Secondary	0	0	0	0	0	0
+Unassigned_NonSplit	0	0	0	0	0	0
+Unassigned_NoFeatures	1019818	1227905	1025485	939202	1621664	1036267
+Unassigned_Overlapping_Length	0	0	0	0	0	0
+Unassigned_Ambiguity	39713	45684	34825	39965	57846	36853

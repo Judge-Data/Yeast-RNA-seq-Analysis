@@ -1,0 +1,7 @@
+Sample	Top overrepresented sequence	Sum of remaining overrepresented sequences
+Control_1	0.41	1.74
+Control_2	0.25	0.5599999999999999
+Control_3	0.45	1.48
+Ethanol_1	0.0	0.0
+Ethanol_2	0.14	0.25
+Ethanol_3	0.19	0.54

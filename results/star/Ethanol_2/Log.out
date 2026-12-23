@@ -1,0 +1,172 @@
+STAR version=2.7.11b
+STAR compilation time,server,dir=2026-10-25T19:30:01+0000 :/opt/conda/conda-bld/star_1792956403651/work/source
+##### Command Line:
+/home/djudge/miniconda3/envs/yeast-rnaseq/bin/STAR-avx2 --runThreadN 4 --genomeDir data/reference/star_index --readFilesIn data/raw/Ethanol_2.fastq.gz --readFilesCommand zcat --outFileNamePrefix results/star/Ethanol_2/ --outSAMtype BAM SortedByCoordinate --outSAMunmapped Within
+##### Initial USER parameters from Command Line:
+outFileNamePrefix                 results/star/Ethanol_2/
+###### All USER parameters from Command Line:
+runThreadN                    4     ~RE-DEFINED
+genomeDir                     data/reference/star_index     ~RE-DEFINED
+readFilesIn                   data/raw/Ethanol_2.fastq.gz        ~RE-DEFINED
+readFilesCommand              zcat        ~RE-DEFINED
+outFileNamePrefix             results/star/Ethanol_2/     ~RE-DEFINED
+outSAMtype                    BAM   SortedByCoordinate        ~RE-DEFINED
+outSAMunmapped                Within        ~RE-DEFINED
+##### Finished reading parameters from all sources
+
+##### Final user re-defined parameters-----------------:
+runThreadN                        4
+genomeDir                         data/reference/star_index
+readFilesIn                       data/raw/Ethanol_2.fastq.gz   
+readFilesCommand                  zcat   
+outFileNamePrefix                 results/star/Ethanol_2/
+outSAMtype                        BAM   SortedByCoordinate   
+outSAMunmapped                    Within   
+
+-------------------------------
+##### Final effective command line:
+/home/djudge/miniconda3/envs/yeast-rnaseq/bin/STAR-avx2   --runThreadN 4   --genomeDir data/reference/star_index   --readFilesIn data/raw/Ethanol_2.fastq.gz      --readFilesCommand zcat      --outFileNamePrefix results/star/Ethanol_2/   --outSAMtype BAM   SortedByCoordinate      --outSAMunmapped Within   
+----------------------------------------
+
+Number of fastq files for each mate = 1
+
+   Input read files for mate 1 :
+-rw-r--r-- 1 djudge djudge 777674547 Dec 22 17:39 data/raw/Ethanol_2.fastq.gz
+
+   readsCommandsFile:
+exec > "results/star/Ethanol_2/_STARtmp/tmp.fifo.read1"
+echo FILE 0
+zcat      "data/raw/Ethanol_2.fastq.gz"
+
+ParametersSolo: --soloCellFilterType CellRanger2.2 filtering parameters:  3000 0.99 10
+WARNING: --limitBAMsortRAM=0, will use genome size as RAM limit for BAM sorting
+Finished loading and checking parameters
+Reading genome generation parameters:
+### /home/djudge/miniconda3/envs/yeast-rnaseq/bin/STAR-avx2   --runMode genomeGenerate      --runThreadN 4   --genomeDir data/reference/star_index   --genomeFastaFiles data/reference/Saccharomyces_cerevisiae.R64-1-1.dna.toplevel.fa      --genomeSAindexNbases 10   --sjdbGTFfile data/reference/Saccharomyces_cerevisiae.R64-1-1.60.gtf   --sjdbOverhang 49
+### GstrandBit=32
+versionGenome                 2.7.4a     ~RE-DEFINED
+genomeType                    Full     ~RE-DEFINED
+genomeFastaFiles              data/reference/Saccharomyces_cerevisiae.R64-1-1.dna.toplevel.fa        ~RE-DEFINED
+genomeSAindexNbases           10     ~RE-DEFINED
+genomeChrBinNbits             18     ~RE-DEFINED
+genomeSAsparseD               1     ~RE-DEFINED
+genomeTransformType           None     ~RE-DEFINED
+genomeTransformVCF            -     ~RE-DEFINED
+sjdbOverhang                  49     ~RE-DEFINED
+sjdbFileChrStartEnd           -        ~RE-DEFINED
+sjdbGTFfile                   data/reference/Saccharomyces_cerevisiae.R64-1-1.60.gtf     ~RE-DEFINED
+sjdbGTFchrPrefix              -     ~RE-DEFINED
+sjdbGTFfeatureExon            exon     ~RE-DEFINED
+sjdbGTFtagExonParentTranscripttranscript_id     ~RE-DEFINED
+sjdbGTFtagExonParentGene      gene_id     ~RE-DEFINED
+sjdbInsertSave                Basic     ~RE-DEFINED
+genomeFileSizes               14716100   100590414        ~RE-DEFINED
+Genome version is compatible with current STAR
+Number of real (reference) chromosomes= 17
+1	I	230218	0
+2	II	813184	262144
+3	III	316620	1310720
+4	IV	1531933	1835008
+5	V	576874	3407872
+6	VI	270161	4194304
+7	VII	1090940	4718592
+8	VIII	562643	6029312
+9	IX	439888	6815744
+10	X	745751	7340032
+11	XI	666816	8126464
+12	XII	1078177	8912896
+13	XIII	924431	10223616
+14	XIV	784333	11272192
+15	XV	1091291	12058624
+16	XVI	948066	13369344
+17	Mito	85779	14417920
+--sjdbOverhang = 49 taken from the generated genome
+Started loading the genome: Tue Dec 22 17:51:40 2026
+
+Genome: size given as a parameter = 14716100
+SA: size given as a parameter = 100590414
+SAindex: size given as a parameter = 1
+Read from SAindex: pGe.gSAindexNbases=10  nSAi=1398100
+nGenome=14716100;  nSAbyte=100590414
+GstrandBit=32   SA number of indices=24385554
+Shared memory is not used for genomes. Allocated a private copy of the genome.
+Genome file size: 14716100 bytes; state: good=1 eof=0 fail=0 bad=0
+Loading Genome ... done! state: good=1 eof=0 fail=0 bad=0; loaded 14716100 bytes
+SA file size: 100590414 bytes; state: good=1 eof=0 fail=0 bad=0
+Loading SA ... done! state: good=1 eof=0 fail=0 bad=0; loaded 100590414 bytes
+Loading SAindex ... done: 6116787 bytes
+Finished loading the genome: Tue Dec 22 17:51:41 2026
+
+Processing splice junctions database sjdbN=364,   pGe.sjdbOverhang=49 
+alignIntronMax=alignMatesGapMax=0, the max intron size will be approximately determined by (2^winBinNbits)*winAnchorDistNbins=589824
+Created thread # 1
+Starting to map file # 0
+mate 1:   data/raw/Ethanol_2.fastq.gz
+Created thread # 2
+Created thread # 3
+BAM sorting: 310086 mapped reads
+BAM sorting bins genomic start loci:
+1	0	139450
+2	0	225562
+3	1	363368
+4	1	478341
+5	1	686426
+6	2	138250
+7	3	147475
+8	3	492094
+9	3	713249
+10	3	972877
+11	3	1422049
+12	4	305554
+13	5	44075
+14	6	168597
+15	6	486756
+16	6	790506
+17	6	883455
+18	6	993362
+19	7	137735
+20	7	451446
+21	7	504668
+22	8	327705
+23	9	338763
+24	9	454224
+25	10	33191
+26	10	326523
+27	10	553721
+28	11	95913
+29	11	217390
+30	11	368898
+31	11	453320
+32	11	456625
+33	11	462936
+34	11	465992
+35	11	637383
+36	11	904413
+37	12	232415
+38	12	636245
+39	13	96804
+40	13	359342
+41	13	549044
+42	14	159546
+43	14	339202
+44	14	678211
+45	14	1028287
+46	15	174090
+47	15	534224
+48	15	701346
+Thread #3 end of input stream, nextChar=-1
+Completed: thread #1
+Completed: thread #3
+Completed: thread #0
+Joined thread # 1
+Completed: thread #2
+Joined thread # 2
+Joined thread # 3
+Dec 22 17:52:27 ..... finished mapping
+RAM after mapping:
+VmPeak:	 1051552 kB; VmSize:	  956688 kB; VmHWM:	  777836 kB; VmRSS:	  726304 kB; 
+RAM after freeing genome index memory:
+VmPeak:	 1051552 kB; VmSize:	  838104 kB; VmHWM:	  777836 kB; VmRSS:	  607720 kB; 
+Dec 22 17:52:27 ..... started sorting BAM
+Max memory needed for sorting = 100304857
+ALL DONE!

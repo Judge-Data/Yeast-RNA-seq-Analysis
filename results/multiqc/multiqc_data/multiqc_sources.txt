@@ -1,0 +1,7 @@
+Module	Section	Sample Name	Source
+FastQC	all_sections	Control_1	/home/djudge/Yeast-RNA-seq-Analysis/results/fastqc/Control_1_fastqc.zip
+FastQC	all_sections	Control_2	/home/djudge/Yeast-RNA-seq-Analysis/results/fastqc/Control_2_fastqc.zip
+FastQC	all_sections	Control_3	/home/djudge/Yeast-RNA-seq-Analysis/results/fastqc/Control_3_fastqc.zip
+FastQC	all_sections	Ethanol_1	/home/djudge/Yeast-RNA-seq-Analysis/results/fastqc/Ethanol_1_fastqc.zip
+FastQC	all_sections	Ethanol_2	/home/djudge/Yeast-RNA-seq-Analysis/results/fastqc/Ethanol_2_fastqc.zip
+FastQC	all_sections	Ethanol_3	/home/djudge/Yeast-RNA-seq-Analysis/results/fastqc/Ethanol_3_fastqc.zip

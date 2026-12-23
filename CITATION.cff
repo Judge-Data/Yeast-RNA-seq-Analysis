@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+
+message: "If you use this computational workflow, please cite this repository and the original study identified in REFERENCES.md."
+
+title: "Yeast RNA-seq Analysis: Transcriptional Response to Ethanol Stress"
+
+type: software
+
+authors:
+  - family-names: Judge
+    given-names: Daniel
+
+repository-code: "https://github.com/Judge-Data/Yeast-RNA-seq-Analysis"
+
+abstract: >-
+  An independent bioinformatics portfolio project
+  implementing an RNA-seq analysis workflow to
+  characterize the transcriptional response of
+  Saccharomyces cerevisiae to ethanol stress.
+  The workflow includes sequencing data acquisition,
+  quality control, genome alignment, gene quantification,
+  differential expression analysis, functional enrichment,
+  and targeted gene population analysis using publicly
+  available experimental data from GEO accession GSE248219.
+
+keywords:
+  - bioinformatics
+  - RNA-seq
+  - transcriptomics
+  - Saccharomyces cerevisiae
+  - ethanol stress
+  - differential expression
+  - ribosome biogenesis
+  - gene ontology
+  - DESeq2
+  - computational biology
+  - reproducible research
+
+license: MIT
